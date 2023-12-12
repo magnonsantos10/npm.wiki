@@ -49,17 +49,7 @@ Realizar instalações manuais de bibliotecas, frameworks e ferramentas pode ser
 
 `npm update` / `npm up`: Atualizará todos os pacotes listados para a versão mais recente e também pacotes ausentes.
 
-## NPM em automação de testes
 
-**Informativo:** Para utilizar o `npm` nos testes com o `protractor` é preciso garantir que o `node.js` está devidamente instalado, a forma mais simples de verificar isso é através do comando `node --version` com o `node.js` instalado podemos seguir os próximos passos.
-
-`npm install protractor -g`: Instalação do `protractor` globalmente.
-
-`npx webdriver-manager update`: Faz atualização do `chromedriver` e do `geckodriver(firefox)` com a versão mais recente do navegador.
-
-`npm i`: Instalação de todas as depedências constantes no arquivo `package.json`.
-
-`npm test` / `npm t`: Utilizado para executar os teste.
 
 
 
